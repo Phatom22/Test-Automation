@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite data-provider-thread-count="5" name="Failed suite [TC Login Test]" guice-stage="DEVELOPMENT" verbose="5">
+  <listeners>
+    <listener class-name="com.sts.automation.Util.ReportListener"/>
+  </listeners>
+  <test thread-count="5" name="TC Login Demo(failed)" verbose="5">
+    <classes>
+      <class name="com.sts.automation.tests.SeleniumTest">
+        <methods>
+          <include name="SignIn"/>
+          <include name="setup"/>
+          <include name="init"/>
+          <include name="close"/>
+          <include name="ValidateSignin"/>
+        </methods>
+      </class> <!-- com.sts.automation.tests.SeleniumTest -->
+    </classes>
+  </test> <!-- TC Login Demo(failed) -->
+</suite> <!-- Failed suite [TC Login Test] -->

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-29T07:36:35 SAST" name="TC Login Test" finished-at="2026-05-29T07:37:26 SAST" duration-ms="51160">
+    <groups>
+    </groups>
+    <test started-at="2026-05-29T07:36:35 SAST" name="TC Login Demo" finished-at="2026-05-29T07:37:26 SAST" duration-ms="51160">
+      <class name="com.sts.automation.tests.SeleniumTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.sts.automation.tests.SeleniumTest@6b2ea799]" started-at="2026-05-29T07:36:36 SAST" name="setup" finished-at="2026-05-29T07:36:51 SAST" duration-ms="15399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.sts.automation.tests.SeleniumTest@6b2ea799]" started-at="2026-05-29T07:36:51 SAST" name="init" finished-at="2026-05-29T07:36:52 SAST" duration-ms="614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="SignIn()[pri:1, instance:com.sts.automation.tests.SeleniumTest@6b2ea799]" started-at="2026-05-29T07:36:52 SAST" name="SignIn" finished-at="2026-05-29T07:37:17 SAST" duration-ms="24851" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignIn -->
+        <test-method signature="ValidateSignin()[pri:2, instance:com.sts.automation.tests.SeleniumTest@6b2ea799]" started-at="2026-05-29T07:37:17 SAST" name="ValidateSignin" finished-at="2026-05-29T07:37:26 SAST" depends-on-methods="com.sts.automation.tests.SeleniumTest.SignIn" duration-ms="9270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateSignin -->
+        <test-method is-config="true" signature="close()[pri:0, instance:com.sts.automation.tests.SeleniumTest@6b2ea799]" started-at="2026-05-29T07:37:26 SAST" name="close" finished-at="2026-05-29T07:37:26 SAST" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- com.sts.automation.tests.SeleniumTest -->
+    </test> <!-- TC Login Demo -->
+  </suite> <!-- TC Login Test -->
+</testng-results>
